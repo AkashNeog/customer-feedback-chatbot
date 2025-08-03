@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Feedback</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; padding: 40px; }
+        form { background: white; padding: 30px; max-width: 500px; margin: auto; box-shadow: 0 0 10px #ccc; }
+        input, textarea, select { width: 100%; padding: 10px; margin: 10px 0; }
+        button { padding: 10px 20px; background: #28a745; color: white; border: none; }
+    </style>
+</head>
+<body>
+    <form method="POST">
+        <h2>📝 Customer Feedback Form</h2>
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="text" name="product" placeholder="Product Name" required />
+        <select name="rating" required>
+            <option value="">Rate Us</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+        </select>
+        <textarea name="review" placeholder="Write your review here..." required></textarea>
+        <button type="submit">Submit Feedback</button>
+    </form>
+</body>
+</html>
